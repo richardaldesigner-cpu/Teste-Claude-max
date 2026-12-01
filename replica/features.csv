@@ -1,0 +1,41 @@
+feature,area,priority,original,clone,notes
+Signup com email,onboarding,must,yes,no,
+Signup com Google,onboarding,must,yes,no,
+Selecionar plataformas usadas (Uber Lyft DoorDash etc),onboarding,must,yes,no,
+Configurar despesas do veículo (fuel maintenance insurance fees tax),expenses,must,yes,no,
+Definir metas de ganho ($/mile $/hour $/trip),goals,must,yes,no,
+Guia de permissões (Accessibility Overlay Notifications Battery),permissions,must,yes,no,
+Serviço Copilot em background persistente,core,must,yes,no,crítico — serviço Android que sobrevive ao OS killer
+Detectar oferta de corrida via Accessibility Services,core,must,yes,no,lê tela de Uber Lyft DoorDash etc em tempo real
+Classificar oferta green/yellow/red baseado nas metas,core,must,yes,no,core loop — comparação earnings vs goals
+Overlay flutuante sobre app de corrida com grade e métricas,core,must,yes,no,floating window com $/mile $/hour net profit
+Calcular lucro líquido por oferta em tempo real (deduzindo expenses),core,must,yes,no,Net Profit Calculator integrado ao Cherry Picker
+Anúncio de voz da classificação da oferta,core,must,yes,no,Text-to-Speech hands-free para segurança
+Captura de screenshot automática da oferta,history,must,yes,no,documentação das ofertas para referência
+Histórico de ofertas com grade e métricas,history,must,yes,no,lista com filtros por plataforma data e grade
+Detalhe da oferta no histórico com screenshot salvo,history,must,yes,no,
+Dashboard home com resumo do dia (trips earnings avg),dashboard,must,yes,no,
+Toggle Copilot on/off no dashboard,dashboard,must,yes,no,
+Período de teste gratuito (trial),subscription,must,yes,no,15 ou 30 dias dependendo da região
+Filtros no histórico por plataforma e por grade,history,should,yes,no,
+Filtro por período (data) no histórico,history,should,yes,no,
+Slider "Simulate Higher Earnings" na oferta expandida,simulation,should,yes,no,modelar cenários e aplicar novos thresholds
+Calculadora de lucro líquido standalone (por período),calculator,should,yes,no,input de ganhos brutos com deduções automáticas
+Configurar quais indicadores aparecem no overlay,settings,should,yes,no,$/mile $/hour $/minute net_profit toggles
+Ajustar velocidade e idioma da voz,settings,should,yes,no,
+Notificações push configuráveis,notifications,should,yes,no,
+Deep link para settings de Accessibility por fabricante,permissions,should,yes,no,Samsung Xiaomi etc com paths diferentes
+"Help me calculate my goals" (assistente de metas),goals,should,yes,no,ajuda o motorista a definir metas razoáveis
+Planos de assinatura (monthly quarterly annual),subscription,should,yes,no,$6.95/mo $17.95/quarter $49.95/year
+Gerenciamento de assinatura in-app,subscription,should,yes,no,
+Suporte a múltiplas plataformas simultaneamente (Uber+Lyft+DD),core,could,yes,no,detectar qual app está mostrando a oferta
+Métricas por zona/horário no histórico,analytics,could,yes,no,comparar earnings por região e time slot
+Mapa miniatura na oferta expandida,detail,could,yes,no,visualizar pickup/dropoff
+Modo escuro,ui,could,yes,no,não confirmado mas padrão de mercado
+FAQ e help center in-app,support,could,yes,no,
+Chat/formulário de contato com suporte,support,could,yes,no,
+Widget de status na notification shade,dashboard,could,yes,no,Copilot active badge persistente
+Versão iOS (além de Android),platform,could,yes,no,lançamento recente — pode ser escopo futuro
+Cherry Picker Game (simulador standalone),marketing,skip,yes,no,produto de marketing separado — não é funcionalidade core
+Parcerias oficiais com Uber/Lyft/DoorDash,partnerships,skip,yes,no,rede de parceiros — não é feature clonável
+Base de mais de 1M de usuários e reviews,network,skip,yes,no,rede e reputação do GigU no mercado brasileiro e americano
