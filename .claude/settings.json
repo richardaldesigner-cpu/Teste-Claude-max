@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Vercel__get_auth_user",
+      "mcp__Vercel__list_teams",
+      "mcp__Vercel__git_namespaces",
+      "mcp__Vercel__search_repo",
+      "mcp__Vercel__filter_project_envs",
+      "mcp__Vercel__get_project",
+      "mcp__Vercel__list_deployments",
+      "mcp__Vercel__get_deployment",
+      "mcp__Vercel__list_projects",
+      "mcp__Vercel__get_storage_stores_by_id",
+      "mcp__Vercel__get_project_env",
+      "mcp__Vercel__list_deployment_events",
+      "mcp__claude-code-remote__get_session",
+      "mcp__claude-code-remote__get_environment",
+      "mcp__claude-code-remote__list_environments",
+      "mcp__claude-code-remote__list_repos",
+      "mcp__claude-code-remote__read_documentation",
+      "mcp__claude-code-remote__list_sessions",
+      "mcp__claude-code-remote__list_events"
+    ]
+  }
+}
